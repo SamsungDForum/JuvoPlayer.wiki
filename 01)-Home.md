@@ -1,7 +1,7 @@
 - [JuvoPlayer](heading)
   * [Dependencies](#dependencies)
-  * [Setup instructions](#setup%20instructions)
-  * [Application launch](#application%20launch)
+  * [Setup instructions](#setup-instructions)
+  * [Application launch](#application-launch)
 
 JuvoPlayer
 =======
