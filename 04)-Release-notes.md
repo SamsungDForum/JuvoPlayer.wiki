@@ -1,4 +1,4 @@
-## Features and release notes
+# Features and release notes
 
   * [JuvoPlayer 1.4.7 (beta)](#JuvoPlayer-1.4.7-(beta))
   * [JuvoPlayer 1.4.6 (beta)](#JuvoPlayer-1.4.6-(beta))
