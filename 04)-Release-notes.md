@@ -1,10 +1,10 @@
 # Features and release notes
 
-  * [JuvoPlayer 1.4.7 (beta)](#JuvoPlayer-1.4.7-(beta))
-  * [JuvoPlayer 1.4.6 (beta)](#JuvoPlayer-1.4.6-(beta))
-  * [JuvoPlayer 1.4.5 (beta)](#JuvoPlayer-1.4.5-(beta))
-  * [JuvoPlayer 1.4.4 (beta)](#JuvoPlayer-1.4.4-(beta))
-  * [JuvoPlayer 1.4.3 (beta)](#JuvoPlayer-1.4.3-(beta))
+  * [JuvoPlayer 1.4.7 (beta)](##JuvoPlayer-1.4.7-(beta))
+  * [JuvoPlayer 1.4.6 (beta)](##JuvoPlayer-1.4.6-(beta))
+  * [JuvoPlayer 1.4.5 (beta)](##JuvoPlayer-1.4.5-(beta))
+  * [JuvoPlayer 1.4.4 (beta)](##JuvoPlayer-1.4.4-(beta))
+  * [JuvoPlayer 1.4.3 (beta)](##JuvoPlayer-1.4.3-(beta))
 
 ## JuvoPlayer 1.4.7 (beta)
 1. Features:
