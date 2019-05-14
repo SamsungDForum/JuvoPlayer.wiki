@@ -35,7 +35,7 @@
 * Not enoght memory for UHD Widevine DRMed video (Tears of steel)
 * Multitasking - switching between runing apps - video sometimes do not recover
 
-##JuvoPlayer 1.4.4 (beta) 
+## JuvoPlayer 1.4.4 (beta) 
 1. Features:
 * All features of the JuvoPlayer 1.4.3
 * The Smart Hub Preview related modifications (deep links backend change)
@@ -46,7 +46,7 @@
 * Not enoght memory for UHD Widevine DRMed video (Tears of steel)
 * Multitasking - switching between runing apps - video sometimes do not recover
 
-##JuvoPlayer 1.4.3 (beta)
+## JuvoPlayer 1.4.3 (beta)
  Includes:
 1. Xamarin Forms and Tizen OpenGL Native based user interface capable to:
 * Select video clip from a list
