@@ -15,7 +15,7 @@
 2. Known issues:
 * Multitasking - switching between runing apps - video sometimes do not recover
 
-**JuvoPlayer 1.4.6 (beta)**
+## JuvoPlayer 1.4.6 (beta)
 1. Features:
 * All features of the JuvoPlayer 1.4.5
 * Update - sync with the original GitHub project - of the RTSP module code (see dependencies)
@@ -25,7 +25,7 @@
 2. Known issues:
 * Multitasking - switching between runing apps - video sometimes do not recover
 
-**JuvoPlayer 1.4.5 (beta)**
+## JuvoPlayer 1.4.5 (beta)
 1. Features:
 * All features of the JuvoPlayer 1.4.4
 * The FFW and REW 'in progress' on screen notification
