@@ -6,7 +6,7 @@
   * [JuvoPlayer 1.4.4 (beta)](#JuvoPlayer-1.4.4-(beta))
   * [JuvoPlayer 1.4.3 (beta)](#JuvoPlayer-1.4.3-(beta))
 
-# JuvoPlayer 1.4.7 (beta)
+## JuvoPlayer 1.4.7 (beta)
 1. Features:
 * All features of the JuvoPlayer 1.4.6
 * Static splash screens for Open GL and Xamarin GUIs
